@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22C3E8&center=true&vCenter=true&width=520&lines=Computer+Engineering+Graduate;Cloud-Native+%26+DevOps+Enthusiast;Kubernetes+%7C+GitOps+%7C+Observability;Full+Stack+Developer;IoT+%7C+ML+Enthusiast;Always+Learning+New+Tech" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22C3E8&center=true&vCenter=true&width=520&lines=Computer+Engineering+Graduate;Cloud-Native+%26+DevOps+Enthusiast;Kubernetes+%7C+GitOps+%7C+Observability;Full+Stack+Engineer;IoT+%7C+ML+Enthusiast;Always+Learning+New+Tech" alt="Typing Animation" />
 </p>
 
 <p align="center">
