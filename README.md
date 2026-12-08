@@ -15,9 +15,23 @@ Here are some ideas to get you started:
 
 
 <!-- Then your heading aligned with the frame -->
-## 🎉 Hey there! I'm Nethmin Tharusha
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:22C3E8&height=210&section=header&text=Hi%20I'm%20Nethmin%20Tharusha&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud-Native%20%7C%20DevOps%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+</p>
 
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=22C3E8&width=435&lines=Computer+Engineering+Undergraduate;Full+Stack+Developer;IoT+%7C+ML+Enthusiast;DevOps+Enthusiast;Cloud-Native+Developer;Always+Learning+New+Tech" alt="Typing Animation" /> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22C3E8&center=true&vCenter=true&width=520&lines=Computer+Engineering+Graduate;Cloud-Native+%26+DevOps+Enthusiast;Kubernetes+%7C+GitOps+%7C+Observability;Full+Stack+Developer;IoT+%7C+ML+Enthusiast;Always+Learning+New+Tech" alt="Typing Animation" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NethminE20&color=22C3E8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/nethmin-tharusha-bb9bb12b0">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tharushaukwaththa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-22C3E8?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
+  </a>
+</p>
 
 ## 🌈 About Me
 
