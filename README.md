@@ -34,14 +34,12 @@ Here are some ideas to get you started:
 </p>
 
 ---
-
 ## 🌈 About Me
 
 - 🔭 **Focus:** Scalable backend systems, cloud-native infrastructure, and full-stack applications
-- ⚙️ **DevOps & Platform:** Kubernetes (K3s/Rancher), GitOps with Argo CD, CI/CD (GitHub Actions, Jenkins, ARC), and Observability (Grafana, Alloy, Loki)
+- ⚙️ **DevOps & Platform:** IaC & Automation (Terraform, Ansible), Kubernetes (K3s/Rancher), GitOps with Argo CD, CI/CD (GitHub Actions, Jenkins, ARC), and Observability (Grafana, Alloy, Loki)
 - 🤖 **Exploring:** IoT solutions, microservices architectures, and machine learning applications
 - 🌱 **Mindset:** Always learning, building, and experimenting with new technologies
-
 ---
 
 ## 🤝 Connect With Me
