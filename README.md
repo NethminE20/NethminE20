@@ -75,7 +75,7 @@ Here are some ideas to get you started:
 
 ### Cloud, DevOps & Tools
 
-☁️ AWS • 🐳 Docker • 🔄 GitHub Actions • 📬 Postman • 🤵‍♂️ Jenkins • ☸️ Kubernetes
+☁️ AWS • 🐳 Docker • 🔄 GitHub Actions • 📬 Postman • 🤵‍♂️ Jenkins • ☸️ Kubernetes • 🐄 Rancher • ⛵ Helm • 🐙 Argo CD • 🚦 Traefik • 📊 Grafana • 📡 Grafana Alloy • 🪵 Loki • 🔐 OpenBao • 🏃 ARC Systems
 
 ## 📊 GitHub Stats
 
