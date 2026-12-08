@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 <!-- Then your heading aligned with the frame -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:22C3E8&height=210&section=header&text=Hi,%20I'm%20Nethmin%20Tharusha&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud-Native%20%7C%20DevOps%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:22C3E8&height=210&section=header&text=Hi,%20I'm%20Nethmin%20Tharusha&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud-Native%20%7C%20DevOps%20%7C%20Full%20Stack%20Engineer&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 </p>
 
 <p align="center">
