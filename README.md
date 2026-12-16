@@ -115,27 +115,6 @@ spec:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-<!-- ═══════════════════════════ PIPELINE ═══════════════════════════ -->
-## 🔁 How I Ship
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" />
-  ➜
-  <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  ➜
-  <img src="https://img.shields.io/badge/Build-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  ➜
-  <img src="https://img.shields.io/badge/Package-0F1689?style=flat-square&logo=helm&logoColor=white" />
-  ➜
-  <img src="https://img.shields.io/badge/GitOps-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
-  ➜
-  <img src="https://img.shields.io/badge/Run-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-  ➜
-  <img src="https://img.shields.io/badge/Observe-F46800?style=flat-square&logo=grafana&logoColor=white" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 ## 📊 GitHub Analytics
 
