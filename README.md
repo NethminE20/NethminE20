@@ -140,7 +140,7 @@ spec:
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NethminE20&show_icons=true&theme=tokyonight&hide_border=true&title_color=22C3E8&icon_color=22C3E8&bg_color=0D1117&rank_icon=github&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NethminE20&show_icons=true&theme=tokyonight&hide_border=true&title_color=22C3E8&icon_color=22C3E8&bg_color=0D1117&rank_icon=github" height="170" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NethminE20&layout=compact&theme=tokyonight&hide_border=true&title_color=22C3E8&bg_color=0D1117&langs_count=8" height="170" alt="Top Languages" />
 </p>
 
