@@ -1,128 +1,160 @@
-<!--
-**NethminE20/NethminE20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-<!-- Then your heading aligned with the frame -->
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:22C3E8&height=210&section=header&text=Hi,%20I'm%20Nethmin%20Tharusha&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud-Native%20%7C%20DevOps%20%7C%20Full%20Stack%20Engineer&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:22C3E8&height=230&section=header&text=Nethmin%20Tharusha&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Cloud-Native%20%E2%80%A2%20DevOps%20%E2%80%A2%20Platform%20%E2%80%A2%20Full%20Stack&descAlignY=56&descSize=18" width="100%" alt="Header Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22C3E8&center=true&vCenter=true&width=520&lines=Computer+Engineering+Graduate;Cloud-Native+%26+DevOps+Enthusiast;Kubernetes+%7C+GitOps+%7C+Observability;Full+Stack+Engineer;IoT+%7C+ML+Enthusiast;Always+Learning+New+Tech" alt="Typing Animation" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22C3E8&center=true&vCenter=true&multiline=false&width=600&height=45&lines=%24+whoami+%E2%86%92+Computer+Engineering+Graduate;%24+kubectl+get+passion+%E2%86%92+Cloud-Native+%26+DevOps;%24+argocd+app+sync+%E2%86%92+GitOps+Everything;%24+terraform+apply+%E2%86%92+Infrastructure+as+Code;%24+grafana+%E2%86%92+Observability+First;%24+while+true%3B+do+learn%3B+done" alt="Typing Animation" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NethminE20&color=22C3E8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <a href="https://www.linkedin.com/in/nethmin-tharusha-bb9bb12b0">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:tharushaukwaththa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-22C3E8?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=NethminE20&color=22C3E8&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/NethminE20?label=Followers&style=flat-square&color=22C3E8&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-22C3E8?style=flat-square&logo=handshake&logoColor=white" alt="Open to opportunities" />
 </p>
 
----
-## 🌈 About Me
-
-- 🔭 **Focus:** Scalable backend systems, cloud-native infrastructure, and full-stack applications
-- ⚙️ **DevOps & Platform:** IaC & Automation (Terraform, Ansible), Kubernetes (K3s/Rancher), GitOps with Argo CD, CI/CD (GitHub Actions, Jenkins, ARC), and Observability (Grafana, Alloy, Loki)
-- 🤖 **Exploring:** IoT solutions, microservices architectures, and machine learning applications
-- 🌱 **Mindset:** Always learning, building, and experimenting with new technologies
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/nethmin-tharusha-bb9bb12b0/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:tharushaukwaththa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-22C3E8?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
-  </a>
-  <a href="https://www.facebook.com/nethmin.tharusha" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/nethmin_tharusha" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nethmin-tharusha-bb9bb12b0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tharushaukwaththa@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.facebook.com/nethmin.tharusha"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/nethmin_tharusha"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 🧑‍💻 About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+```yaml
+apiVersion: v1
+kind: Engineer
+metadata:
+  name: nethmin-tharusha
+  labels:
+    role: cloud-native-devops-engineer
+    location: sri-lanka
+spec:
+  education: B.Sc. Computer Engineering
+  focus:
+    - Scalable backend systems
+    - Cloud-native infrastructure
+    - Full-stack applications
+  platform:
+    iac:           [Terraform, Ansible]
+    orchestration: [Kubernetes, K3s, Rancher, Helm]
+    gitops:        Argo CD
+    ci_cd:         [GitHub Actions, ARC, Jenkins]
+    observability: [Grafana, Alloy, Loki]
+    secrets:       OpenBao
+  exploring: [IoT, Microservices, Machine Learning]
+  status:
+    learning: always
+    coffee:   ☕ required
+```
+
+</td>
+<td width="45%" valign="top">
+
+### ⚡ Quick Facts
+
+- 🔭 Building **production-grade K8s platforms** with GitOps
+- 🏗️ Turning infra into **reproducible code**
+- 📈 Believer in **"if it's not observed, it's broken"**
+- 🔐 Secrets management with **OpenBao**
+- 🤖 Tinkering with **IoT & ML** on the side
+- 🌱 Always **learning, building & experimenting**
+- 💬 Ask me about **Kubernetes, GitOps, CI/CD**
+- 📫 Reach me at **tharushaukwaththa@gmail.com**
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- ═══════════════════════════ TECH ═══════════════════════════ -->
 ## 🚀 Tech Arsenal
 
-### 💻 Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang" />
-  <img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
+<h3 align="center">💻 Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,go,dart,js,c,groovy,bash&theme=dark&perline=8" alt="Languages" />
 </p>
 
-### 🧩 Frameworks, Libraries & Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<h3 align="center">🧩 Frameworks & Backend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,flask,react,flutter,nodejs,express&theme=dark" alt="Frameworks" />
 </p>
 
-### 🗄️ Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<h3 align="center">🗄️ Databases</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" />
 </p>
 
-### ☁️ Cloud, DevOps & Observability
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" alt="Rancher" />
+<h3 align="center">☁️ Cloud, DevOps & Tooling</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,jenkins,githubactions,grafana,linux,git,postman&theme=dark&perline=11" alt="DevOps" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
   <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
+  <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" alt="Rancher" />
+  <img src="https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black" alt="K3s" />
   <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" alt="Traefik" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/ARC_Systems-181717?style=for-the-badge&logo=github&logoColor=white" alt="ARC Systems" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/ARC_Runners-181717?style=for-the-badge&logo=github&logoColor=white" alt="ARC" />
   <img src="https://img.shields.io/badge/Grafana_Alloy-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana Alloy" />
   <img src="https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Loki" />
   <img src="https://img.shields.io/badge/OpenBao-000000?style=for-the-badge&logo=vault&logoColor=22C3E8" alt="OpenBao" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 📊 GitHub Stats
+<!-- ═══════════════════════════ PIPELINE ═══════════════════════════ -->
+## 🔁 How I Ship
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NethminE20&show_icons=true&theme=tokyonight&hide_border=true&title_color=22C3E8&icon_color=22C3E8&bg_color=0D1117" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NethminE20&layout=compact&theme=tokyonight&hide_border=true&title_color=22C3E8&bg_color=0D1117" height="165" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" />
+  ➜
+  <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  ➜
+  <img src="https://img.shields.io/badge/Build-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  ➜
+  <img src="https://img.shields.io/badge/Package-0F1689?style=flat-square&logo=helm&logoColor=white" />
+  ➜
+  <img src="https://img.shields.io/badge/GitOps-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
+  ➜
+  <img src="https://img.shields.io/badge/Run-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  ➜
+  <img src="https://img.shields.io/badge/Observe-F46800?style=flat-square&logo=grafana&logoColor=white" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NethminE20&show_icons=true&theme=tokyonight&hide_border=true&title_color=22C3E8&icon_color=22C3E8&bg_color=0D1117&rank_icon=github&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NethminE20&layout=compact&theme=tokyonight&hide_border=true&title_color=22C3E8&bg_color=0D1117&langs_count=8" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=NethminE20&theme=tokyonight&hide_border=true&ring=22C3E8&fire=22C3E8&currStreakLabel=22C3E8&background=0D1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NethminE20&bg_color=0D1117&color=22C3E8&line=22C3E8&point=FFFFFF&area=true&area_color=22C3E8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
+</p>
+
+<h3 align="center">🏆 Trophies</h3>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=NethminE20&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
 </p>
 
 <p align="center">
@@ -133,10 +165,15 @@ Here are some ideas to get you started:
   </picture>
 </p>
 
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  ⭐ <i>Feel free to check out my repositories and connect with me!</i>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:22C3E8&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <i>⭐ Feel free to explore my repositories — and let's build something awesome together!</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C3E8,50:203A43,100:0F2027&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer Wave" />
 </p>
