@@ -152,11 +152,6 @@ spec:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=NethminE20&bg_color=0D1117&color=22C3E8&line=22C3E8&point=FFFFFF&area=true&area_color=22C3E8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
 </p>
 
-<h3 align="center">🏆 Trophies</h3>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=NethminE20&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NethminE20/NethminE20/output/github-contribution-grid-snake-dark.svg" />
